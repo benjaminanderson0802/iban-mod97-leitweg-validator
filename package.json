@@ -1,0 +1,51 @@
+{
+  "name": "iban-mod97-leitweg-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency ISO 13616/7064 Mod-97 IBAN, German XRechnung Leitweg-ID (BR-DE-15), Luhn & EN 16931 pre-send validator",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "bin": {
+    "einvoice-check": "./bin/einvoice-check.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "author": "Anderson Factory <ben@andersoneducation.us> (https://plugins.andersonfactory.com/)",
+  "homepage": "https://plugins.andersonfactory.com/zugferd-leitweg-validator/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benjaminanderson0802/iban-mod97-leitweg-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benjaminanderson0802/iban-mod97-leitweg-validator/issues"
+  },
+  "keywords": [
+    "iban",
+    "mod97",
+    "iso7064",
+    "leitweg-id",
+    "xrechnung",
+    "zugferd",
+    "en16931",
+    "shopware",
+    "luhn"
+  ]
+}
